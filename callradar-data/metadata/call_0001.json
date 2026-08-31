@@ -1,0 +1,9 @@
+{
+  "id": "call_0001",
+  "customer_name": "David Miller",
+  "customer_id": "david_miller",
+  "agent_name": "Rachel Torres",
+  "agent_id": "rachel_torres",
+  "start_time": "2026-08-27T22:14:11.350869",
+  "intended_category": "card_fraud_block"
+}

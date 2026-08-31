@@ -1,0 +1,9 @@
+{
+  "id": "call_0004",
+  "customer_name": "Sarah Jenkins",
+  "customer_id": "sarah_jenkins",
+  "agent_name": "James Wilson",
+  "agent_id": "james_wilson",
+  "start_time": "2026-08-28T10:14:11.350869",
+  "intended_category": "complaint_escalation"
+}

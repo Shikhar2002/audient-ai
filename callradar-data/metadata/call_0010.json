@@ -1,0 +1,9 @@
+{
+  "id": "call_0010",
+  "customer_name": "Alice Walker",
+  "customer_id": "alice_walker",
+  "agent_name": "Michael Scott",
+  "agent_id": "michael_scott",
+  "start_time": "2026-08-29T10:14:11.350869",
+  "intended_category": "billing_dispute"
+}

@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --ease-apple: cubic-bezier(0.23, 1, 0.32, 1);
+    --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+  }
+
+  body {
+    background-color: #f4f1ea;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(45, 90, 67, 0.08) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(194, 120, 3, 0.07) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(112, 26, 117, 0.04) 0px, transparent 60%),
+      radial-gradient(at 100% 100%, rgba(59, 116, 87, 0.06) 0px, transparent 50%);
+    background-attachment: fixed;
+    color: #292524;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    letter-spacing: -0.015em;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    letter-spacing: -0.025em;
+    font-weight: 600;
+    color: #1c1917;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Warm Alabaster & Sage Glass Panels */
+.apple-glass {
+  background: rgba(250, 248, 244, 0.88);
+  backdrop-filter: blur(28px) saturate(160%);
+  -webkit-backdrop-filter: blur(28px) saturate(160%);
+  border: 1px solid rgba(120, 110, 95, 0.14);
+  border-top: 1px solid rgba(255, 255, 255, 0.95);
+  box-shadow: 0 10px 30px -10px rgba(70, 60, 45, 0.06), 0 1px 3px rgba(70, 60, 45, 0.03);
+}
+
+.apple-glass-card {
+  background: rgba(250, 248, 244, 0.82);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(120, 110, 95, 0.12);
+  border-top: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow: 0 4px 20px -4px rgba(70, 60, 45, 0.05), 0 1px 2px rgba(70, 60, 45, 0.02);
+  transition: all 180ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.apple-glass-card:hover {
+  background: #fdfbf7;
+  border-color: rgba(120, 110, 95, 0.22);
+  transform: translateY(-1.5px);
+  box-shadow: 0 12px 28px -6px rgba(70, 60, 45, 0.1);
+}
+
+/* Fluid Button Press Interaction */
+.apple-btn-active:active {
+  transform: scale(0.97);
+  transition: transform 100ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Organic Warm Badges */
+.apple-pill-danger {
+  background: rgba(194, 65, 12, 0.1);
+  color: #9a3412;
+  border: 1px solid rgba(194, 65, 12, 0.25);
+}
+
+.apple-pill-warning {
+  background: rgba(194, 120, 3, 0.1);
+  color: #854d0e;
+  border: 1px solid rgba(194, 120, 3, 0.25);
+}
+
+.apple-pill-success {
+  background: rgba(45, 90, 67, 0.1);
+  color: #1e382b;
+  border: 1px solid rgba(45, 90, 67, 0.25);
+}
+
+.apple-pill-neutral {
+  background: rgba(120, 110, 95, 0.08);
+  color: #44403c;
+  border: 1px solid rgba(120, 110, 95, 0.15);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 110, 95, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(120, 110, 95, 0.38);
+}
+
+/* Fluid Entrance Animation */
+@keyframes appleEntry {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-apple-in {
+  animation: appleEntry 200ms cubic-bezier(0.23, 1, 0.32, 1) forwards;
+}

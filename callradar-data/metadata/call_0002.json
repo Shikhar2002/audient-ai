@@ -1,0 +1,9 @@
+{
+  "id": "call_0002",
+  "customer_name": "Elena Rostova",
+  "customer_id": "elena_rostova",
+  "agent_name": "Michael Scott",
+  "agent_id": "michael_scott",
+  "start_time": "2026-08-28T02:14:11.350869",
+  "intended_category": "loan_query"
+}
